@@ -10,7 +10,7 @@ pyinstaller --onefile ^
 --hidden-import=questionary ^
 --hidden-import=prompt_toolkit ^
 --hidden-import=rich ^
-cli_app.py
+main.py
 
-echo Build completed! Check dist/cli_app.exe
+echo Build completed! Check dist/main.exe
 pause

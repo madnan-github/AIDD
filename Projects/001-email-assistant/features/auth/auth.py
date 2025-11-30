@@ -32,7 +32,7 @@ def verify_passkey():
     
     attempts = 3
     while attempts > 0:
-        from cli_app import safe_ask
+        from main import safe_ask
         import questionary
         
         entered_passkey = safe_ask(questionary.password, "Enter passkey:")
@@ -61,7 +61,7 @@ def change_passkey():
     
     console.print(Panel(Text("🔐 Change Passkey", style="bold blue")))
     
-    from cli_app import safe_ask
+    from main import safe_ask
     import questionary
     
     new_passkey = safe_ask(questionary.password, "Enter new passkey:")
